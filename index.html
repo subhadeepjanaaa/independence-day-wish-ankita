@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Independence Day Mistu! ✨💖 | 15.08.2026</title>
+  <meta name="description" content="A special romantic Independence Day celebration website created for Mistu by Subhadeep.">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+  <!-- Cursor Sparkles Canvas -->
+  <canvas id="cursor-canvas"></canvas>
+
+  <!-- 1. HERO SECTION & COUNTDOWN -->
+  <section class="hero-section">
+    <span class="hero-badge">15.08.2026 • A Special Day For A Special Girl ✨</span>
+    <span class="hero-subtitle">Celebrating Freedom & You</span>
+    <h1 id="hero-title" class="hero-title">Happy Independence Day,<br>Mistu! ✨💖</h1>
+    <p class="hero-tagline">
+      To the girl who gives my heart wings to fly and fills my world with endless happiness. 
+      Here’s a magical celebration of freedom, built just to see you smile!
+    </p>
+
+    <!-- Countdown Timer -->
+    <div class="countdown-container">
+      <div class="countdown-box">
+        <span id="days" class="countdown-num">00</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-box">
+        <span id="hours" class="countdown-num">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-box">
+        <span id="minutes" class="countdown-num">00</span>
+        <span class="countdown-label">Mins</span>
+      </div>
+      <div class="countdown-box">
+        <span id="seconds" class="countdown-num">00</span>
+        <span class="countdown-label">Secs</span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll Down For Surprises</span>
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- 2. VIRTUAL FLAG HOISTING SECTION -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">A Special Moment</span>
+      <h2 class="section-title">Let the Colors of Freedom Fly! ✨</h2>
+    </div>
+
+    <div class="cake-card-wrapper flag-card-wrapper">
+      <p id="flag-status" class="cake-instructions">
+        Tap the button below to unfurl the Tricolor and make a beautiful wish today!
+      </p>
+
+      <!-- Flag Container -->
+      <div class="flag-container">
+        <div class="flag-pole"></div>
+        <div class="flag" id="national-flag">
+          <div class="flag-saffron"></div>
+          <div class="flag-white">
+            <div class="chakra-container">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Ashoka_Chakra.svg" class="ashoka-chakra" alt="Ashoka Chakra">
+            </div>
+          </div>
+          <div class="flag-green"></div>
+        </div>
+      </div>
+
+      <!-- Glowing Personalized Banner -->
+      <h3 class="cake-name-banner">To A Beautiful Future Together ✨</h3>
+
+      <button id="hoist-flag-btn" class="blow-btn">✨ Unfurl the Magic ✨</button>
+    </div>
+  </section>
+
+  <!-- 3. MISTU'S INTERACTIVE WISHLIST -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">I'd Love to Spoil You</span>
+      <h2 class="section-title">Tell Me Your Heart's Desire 💫</h2>
+    </div>
+
+    <div class="wishlist-form-card">
+      <p style="text-align: center; color: var(--text-muted); font-size: 1.05rem; margin-bottom: 35px;">
+        What would make you smile today? Whether it's a small gift, a fun outing, or your favorite food craving, I’d love to try and make it happen! 💖
+      </p>
+
+      <div class="wishlist-grid">
+        <!-- Input 1: Desired Gift -->
+        <div class="wishlist-input-group">
+          <label class="wishlist-label" for="wishlist-gift">
+            <span>🎁</span> Any little gift you want?
+          </label>
+          <input type="text" id="wishlist-gift" class="wishlist-input" placeholder="e.g., A cute ring, flowers, a dress...">
+        </div>
+
+        <!-- Input 2: Desired Place / Date -->
+        <div class="wishlist-input-group">
+          <label class="wishlist-label" for="wishlist-location">
+            <span>🏖️</span> Anywhere you want to go?
+          </label>
+          <input type="text" id="wishlist-location" class="wishlist-input" placeholder="e.g., A cozy café, a long drive, shopping...">
+        </div>
+
+        <!-- Input 3: Desired Food -->
+        <div class="wishlist-input-group">
+          <label class="wishlist-label" for="wishlist-food">
+            <span>🍕</span> Anything you're craving?
+          </label>
+          <input type="text" id="wishlist-food" class="wishlist-input" placeholder="e.g., Pizza, Biryani, Chocolate, Ice cream...">
+        </div>
+      </div>
+
+      <button id="save-wishlist-btn" class="save-wishlist-btn">💖 Send Your Wishes ✨</button>
+
+      <div id="wishlist-success-msg" class="wishlist-success-msg">
+        💌 Your wishes have been securely sent! I'll do my best to make them come true! 👑✨
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ROMANTIC TRIVIA QUIZ SECTION -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">Just For Fun</span>
+      <h2 class="section-title">A Little Guessing Game 💘</h2>
+    </div>
+
+    <div class="quiz-container">
+      <div class="quiz-question-box">
+        <h3 class="quiz-q-title">Q: What is the most magical thing about Mistu's free spirit? ✨</h3>
+        <div class="quiz-options-grid">
+          <button class="quiz-opt-btn">Her Beautiful Eyes 👁️</button>
+          <button class="quiz-opt-btn">Her Sweet Laugh 😊</button>
+          <button class="quiz-opt-btn">Her Pure Heart 💖</button>
+          <button class="quiz-opt-btn" data-correct="true">ALL OF THE ABOVE! 👑✨</button>
+        </div>
+      </div>
+
+      <div id="quiz-score-badge" class="quiz-score-badge"></div>
+    </div>
+  </section>
+
+  <!-- 5. POLAROID MEMORY GALLERY -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">Beautiful Memories</span>
+      <h2 class="section-title">Moments That Make Me Smile 📸</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Card 1 -->
+      <div class="polaroid-card" style="--rotation: -3deg;">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/photo1.jpg" alt="Mistu & Subhadeep Hug">
+        </div>
+        <div class="polaroid-caption">A Moment I'll Always Cherish 💖</div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="polaroid-card" style="--rotation: 2deg;">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/photo2.jpg" alt="Mistu & Subhadeep Special Moment">
+        </div>
+        <div class="polaroid-caption">The Girl Who Stole My Heart 👑✨</div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="polaroid-card" style="--rotation: -2deg;">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/photo3.jpg" alt="Mistu & Subhadeep Outdoor Memory">
+        </div>
+        <div class="polaroid-caption">Hoping for a Thousand More 🌸</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. RANDOM WISH GENERATOR CARD -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">A Little Magic</span>
+      <h2 class="section-title">A Special Surprise For You ✨</h2>
+    </div>
+
+    <div class="wish-generator-card">
+      <div id="wish-display" class="wish-text-display">
+        💖 Tap the button below to see a special surprise message just for you!
+      </div>
+      <button id="generate-wish-btn" class="generate-wish-btn">🔮 Reveal The Message 💖</button>
+    </div>
+  </section>
+
+  <!-- 7. WHY YOU ARE SO SPECIAL -->
+  <section class="section-container reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">Why You're Amazing</span>
+      <h2 class="section-title">What Makes You So Special ✨</h2>
+    </div>
+
+    <div class="reasons-grid">
+      <div class="reason-card">
+        <span class="reason-icon">😊</span>
+        <h3 class="reason-title">Your Precious Smile</h3>
+        <p class="reason-desc">Your smile outshines the brightest fireworks and instantly puts a warm glow in my heart.</p>
+      </div>
+
+      <div class="reason-card">
+        <span class="reason-icon">💖</span>
+        <h3 class="reason-title">Your Pure Heart</h3>
+        <p class="reason-desc">The way you care for everyone and bring tenderness into everything you do is simply beautiful.</p>
+      </div>
+
+      <div class="reason-card">
+        <span class="reason-icon">🌟</span>
+        <h3 class="reason-title">Your Presence</h3>
+        <p class="reason-desc">No matter where I am, talking with you feels like magic. I feel incredibly lucky to know you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SECRET LOVE LETTER SECTION -->
+  <section class="section-container letter-section reveal-on-scroll">
+    <div class="section-header">
+      <span class="section-badge">A Note Just For You</span>
+      <h2 class="section-title">A Secret Letter 💌</h2>
+    </div>
+
+    <div class="envelope-wrapper">
+      <div class="envelope-icon">💌</div>
+      <p class="letter-prompt-text">
+        I wrote a secret letter just for you on this special day! Click below to unseal it.
+      </p>
+      <button id="open-letter-btn" class="open-letter-btn">Open The Letter 💖</button>
+    </div>
+  </section>
+
+  <!-- LOVE LETTER MODAL -->
+  <div id="letter-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button id="close-letter-btn" class="modal-close-btn">&times;</button>
+      <h3 class="letter-header">Happy Independence Day, Mistu! ✨</h3>
+      <div class="letter-body">
+Dearest Mistu,
+
+Happy Independence Day! (15/08/2026) 🎉✨
+
+On this historic and wonderful day, I want to tell you how incredibly special you are to me. While our nation celebrates freedom, my heart celebrates the day you walked into my life. Knowing you is one of the greatest blessings I could ever ask for.
+
+Thank you for every shared laugh, every late-night conversation, and for being the most wonderful person in my world. Your kindness, beauty, and bright, free spirit light up my life every single day.
+
+May this day bring you boundless joy, endless success, peace, and all the happiness your heart can hold. I hope to always stand by your side, support your dreams, and maybe one day call you mine.
+
+Yours truly,
+Subhadeep 💖
+      </div>
+      <div class="letter-footer">~ Subhadeep ❤️</div>
+    </div>
+  </div>
+
+  <!-- PHOTO LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="modal-overlay">
+    <div style="display: flex; flex-direction: column; align-items: center; position: relative;">
+      <button id="close-lightbox-btn" class="modal-close-btn" style="position: absolute; top: -50px; right: 0; background: white;">&times;</button>
+      <div class="lightbox-img-wrapper">
+        <img id="lightbox-img" src="" alt="Enlarged Memory Photo">
+      </div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Handcrafted with <span>♥</span> exclusively for Mistu by Subhadeep</p>
+    <a href="admin.html" class="admin-link-footer">🔒 Subhadeep's Admin Portal</a>
+  </footer>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-firestore-compat.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

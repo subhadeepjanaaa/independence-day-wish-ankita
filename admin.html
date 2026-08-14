@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subhadeep's Admin Portal 🔒 | Mistu's Independence Day Wishes</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="admin-container">
+    <div class="admin-header">
+      <h1 class="admin-title">Subhadeep's Admin Portal 🔒👑</h1>
+      <p class="admin-subtitle">View & Manage Mistu's Independence Day Wishes & Secret Requests</p>
+    </div>
+
+    <!-- PIN Unlock Screen -->
+    <div id="pin-screen" class="pin-screen">
+      <div style="font-size: 3rem; margin-bottom: 10px;">🔐</div>
+      <h2 style="color: var(--accent-gold); margin-bottom: 8px;">Enter Admin PIN</h2>
+      <p style="color: var(--text-muted); font-size: 0.9rem;">Hint: Independence date & year (<strong>15082026</strong>)</p>
+      <input type="password" id="pin-input" class="pin-input" placeholder="15082026" maxlength="8" autofocus>
+      <button id="pin-btn" class="pin-btn">Unlock Admin Portal ✨</button>
+    </div>
+
+    <!-- Dashboard Content (Revealed after PIN) -->
+    <div id="dashboard-content" class="dashboard-content">
+      <div id="wishes-list">
+        <!-- Loaded via JavaScript -->
+      </div>
+
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="index.html" class="back-link">← Return to Main Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.3.1/firebase-firestore-compat.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

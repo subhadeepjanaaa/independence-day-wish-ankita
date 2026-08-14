@@ -1,0 +1,240 @@
+/* -------------------------------------------------------------
+   BOYFRIEND ADMIN DASHBOARD CSS - 100% MOBILE-FRIENDLY
+   ------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,400&display=swap');
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #0f051d 0%, #1c0827 50%, #090210 100%);
+  --accent-gold: #ffd700;
+  --accent-pink: #ff4081;
+  --accent-rose: #ff758c;
+  --text-main: #fff0f5;
+  --text-muted: #d1b3c4;
+  --glass-bg: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 215, 0, 0.25);
+  --shadow-glow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.admin-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.admin-header {
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 20px;
+}
+
+.admin-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 5.5vw, 2.4rem);
+  color: var(--accent-gold);
+  margin-bottom: 6px;
+}
+
+.admin-subtitle {
+  color: var(--text-muted);
+  font-size: clamp(0.85rem, 3.2vw, 1rem);
+}
+
+/* PIN Screen */
+.pin-screen {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 35px 20px;
+  max-width: 400px;
+  width: 100%;
+  margin: 30px auto;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* 16px font size prevents mobile browser auto-zoom */
+.pin-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 4px;
+  margin: 20px 0;
+  outline: none;
+}
+
+.pin-btn {
+  background: linear-gradient(135deg, var(--accent-gold), #b8860b);
+  color: #000000;
+  font-weight: 700;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  min-height: 48px;
+  touch-action: manipulation;
+}
+
+.pin-btn:hover, .pin-btn:active {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+/* Dashboard Content */
+.dashboard-content {
+  display: none;
+}
+
+.dashboard-content.active {
+  display: block;
+}
+
+.wishes-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 25px 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.wish-item-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+}
+
+.wish-item-row:last-child {
+  border-bottom: none;
+}
+
+.wish-icon {
+  font-size: 2rem;
+  background: rgba(255, 215, 0, 0.1);
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--glass-border);
+}
+
+.wish-details {
+  flex: 1;
+  width: 100%;
+}
+
+.wish-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--accent-gold);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.wish-value {
+  font-size: clamp(1.05rem, 4vw, 1.3rem);
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.wish-status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  touch-action: manipulation;
+  min-height: 44px;
+}
+
+.status-pending {
+  background: rgba(255, 117, 140, 0.2);
+  color: var(--accent-rose);
+  border: 1px solid var(--accent-rose);
+}
+
+.status-granted {
+  background: rgba(76, 175, 80, 0.2);
+  color: #81c784;
+  border: 1px solid #4caf50;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-pink);
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 50px;
+  background: rgba(255, 64, 129, 0.1);
+  border: 1px solid rgba(255, 64, 129, 0.3);
+  min-height: 48px;
+  touch-action: manipulation;
+}
+
+/* Mobile Media Queries */
+@media (max-width: 550px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .wish-item-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .wish-status-badge {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .wishes-card {
+    padding: 20px 14px;
+  }
+}
